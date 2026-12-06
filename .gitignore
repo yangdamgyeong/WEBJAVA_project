@@ -22,3 +22,10 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+/.metadata/
+
+# Eclipse 로컬 서버 설정
+/Servers/
+
+# 외부 API 키 (keys.properties.example 참고)
+keys.properties
