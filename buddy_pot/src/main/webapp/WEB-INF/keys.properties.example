@@ -1,0 +1,10 @@
+# 외부 API 키 설정
+# 이 파일을 같은 폴더에 keys.properties 로 복사한 뒤 발급받은 값을 넣는다.
+# keys.properties 는 .gitignore 에 들어 있어서 GitHub 에 올라가지 않는다.
+# 값을 비워 두면 해당 기능(카카오맵 / KOPIS 공연 가져오기)만 꺼진다.
+
+# 카카오디벨로퍼스 > 내 애플리케이션 > 앱 키 > JavaScript 키
+kakaoJsKey=
+
+# KOPIS(공연예술통합전산망) Open API 서비스키
+kopisKey=
